@@ -4,7 +4,7 @@
   "description": "Language Server Protocol implementation for hledger plain text accounting",
   "main": "./out/server.js",
   "bin": {
-    "hledger-lsp": "./out/server.js"
+    "hledger-lsp": "out/server.js"
   },
   "files": [
     "out/**/*",
