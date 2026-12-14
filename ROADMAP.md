@@ -32,6 +32,8 @@
   reloads its config.
 - Deferred dependency majors: TypeScript 7 (typescript-eslint peers <6.1).
 - Exact-decimal (BigInt) parsing for commodities with more than 10 decimal places.
+- `hledgerPath` setting (`src/server/settings.ts`, README) is documented but
+  never read: the server never runs hledger. Remove it or give it a use.
 
 ## Completed
 
